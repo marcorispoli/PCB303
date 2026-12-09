@@ -20,4 +20,12 @@ da 3K3 a 33K
 portando anche la VDEV
 
 
+# Interfaccia temperatura Tubo
+Rivedere per compatibilità con XM1016T (rispetto a XK1016T)
+
+# Rivedere sensori fine corsa per obsolescenza
+
+# Rivedere connettori per sensore filtro Z275 rispetto a Z190
+
+
 
