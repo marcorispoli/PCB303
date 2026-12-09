@@ -1,0 +1,23 @@
+# Corto circuito tra pista Opto Back e Opto Front
+
+Uso Opto Trap per rilevare BACK per risolvere provvisioriamente
+poi converrà dirottare l'ingresso BACK in quello TRAP per non modificare il firmware
+
+- Rimuovere R11
+- Rimuovere R93
+- Collegare R113 con uC_OptoTrap (R93 lato uC)
+
+
+# Aumentare R pullup sui sensori di zero
+da 3K3 a 33K
+- R80
+- R89
+- R97
+- R106
+- R115
+
+# Sdoppiare connettore canbus per agevolare cablaggio
+portando anche la VDEV
+
+
+

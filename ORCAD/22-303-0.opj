@@ -1,5 +1,6 @@
 (ExpressProject ""
   (ProjectVersion "19981106")
+  (SoftwareVersion "17.4-2019 P001 (3823098) [10/7/2019]-[10/08/24]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library")
@@ -64,7 +65,10 @@
     (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
     (BOM_One_Part_Per_Line "FALSE")
     (Open_BOM_in_Excel "TRUE")
-    (BOM_View_Output "FALSE"))
+    (BOM_View_Output "FALSE")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420"))
+  (Folder "Layout")
   (Folder "Outputs"
     (File ".\22-303-0.drc"
       (Type "Report"))
@@ -82,47 +86,16 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 2 3 -1 -1 -8 -31 0 426 0 447"))
-      (Tab 0))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 26 971 26 617")
-        (Scroll "0 0")
-        (Zoom "101")
-        (Occurrence "/"))
-      (Path "D:\UTENTI\00.LAVORI IN CORSO\METALTRONICA\22-303-0\22-303-0.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "OPTO_SECTION_1"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 52 1001 52 647")
-        (Scroll "0 0")
-        (Zoom "116")
-        (Occurrence "/"))
-      (Path "D:\UTENTI\00.LAVORI IN CORSO\METALTRONICA\22-303-0\22-303-0.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "POWER"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 78 1027 78 673")
-        (Scroll "0 0")
-        (Zoom "116")
-        (Occurrence "/"))
-      (Path "D:\UTENTI\00.LAVORI IN CORSO\METALTRONICA\22-303-0\22-303-0.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "SINOTTICO"))
-    (Doc
-      (Type "COrSchematicDoc")
-      (Frame
-        (Placement "44 0 1 -1 -1 -8 -31 104 1053 104 699")
-        (Scroll "0 0")
-        (Zoom "101")
-        (Occurrence "/"))
-      (Path "D:\UTENTI\00.LAVORI IN CORSO\METALTRONICA\22-303-0\22-303-0.DSN")
-      (Schematic "SCHEMATIC1")
-      (Page "uC")))
-  (MPSSessionName "Osvaldo_Collalti")
-  (ISPCBBASICLICENSE "false"))
+        (Placement "44 2 3 -1 -1 0 0 0 426 0 447"))
+      (Tab 0)))
+  (MPSSessionName "user")
+  (ISPCBBASICLICENSE "false")
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs"))
