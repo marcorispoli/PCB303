@@ -3,7 +3,7 @@
 Uso Opto Trap per rilevare BACK per risolvere provvisioriamente
 poi converrà dirottare l'ingresso BACK in quello TRAP per non modificare il firmware
 
-- Rimuovere R11
+- Rimuovere R111
 - Rimuovere R93
 - Collegare R113 con uC_OptoTrap (R93 lato uC)
 
@@ -18,6 +18,9 @@ da 3K3 a 33K
 
 # Sdoppiare connettore canbus per agevolare cablaggio
 portando anche la VDEV
+
+# Modificare pin1 con 2 sul connettore del led di potenza
+per renderlo compatibile con i led di produ.
 
 
 
