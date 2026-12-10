@@ -1,6 +1,6 @@
 (ExpressProject ""
   (ProjectVersion "19981106")
-  (SoftwareVersion "17.4-2019 P001 (3823098) [10/7/2019]-[12/09/26]")
+  (SoftwareVersion "17.4-2019 P001 (3823098) [10/7/2019]-[12/10/26]")
   (ProjectType "PCB")
   (Folder "Design Resources"
     (Folder "Library")
@@ -38,5 +38,5 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 363 0 911"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 402 0 911"))
       (Tab 0))))
